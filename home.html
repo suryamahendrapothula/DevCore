@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dairy Door - Pure Freshness</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Dairy Door</div>
+
+        <div class="search">
+            <input type="text" id="search-input" placeholder="Search products">
+        </div>
+
+        <div class="nav-links">
+            <a href="home.html#products">Products</a>
+            <div class="dropdown">
+                Categories
+                <div class="dropdown-content">
+                    <p onclick="filterCategory('all')">All Products</p>
+                    <p onclick="filterCategory('Milk')">Milk & Cream</p>
+                    <p onclick="filterCategory('Paneer')">Cheese & Paneer</p>
+                    <p onclick="filterCategory('Icecream')">Frozen Desserts</p>
+                    <p onclick="filterCategory('Beverages')">Dairy Beverages</p>
+                    <p onclick="filterCategory('Bakery')">Butter & Ghee</p>
+                    <p onclick="filterCategory('Healthy')">Yogurt & Probitoics</p>
+                </div>
+            </div>
+            <a href="login.html">Login</a>
+            <a href="cart.html" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <div class="hero-section">
+        <div class="banner">
+            <div class="banner-overlay"></div>
+            <div class="banner-content">
+                <h1>Pure Dairy, Delivered Fresh</h1>
+                <p>Experience the finest dairy products from farm to your doorstep.</p>
+                <a href="#products" class="shop-now">Shop Now</a>
+            </div>
+            <div class="slider">
+                <img src="images/milk_wide.png" alt="Fresh Milk">
+                <img src="images/paneer_wide.png" alt="Quality Paneer">
+                <img src="images/icecream_wide.png" alt="Classic Icecream">
+                <img src="images/milk_wide.png" alt="Fresh Milk">
+            </div>
+        </div>
+    </div>
+
+    <section id="products" class="products">
+        <h2>Trending Products</h2>
+
+        <div class="product-grid" id="product-grid">
+            <!-- Category: Milk & Cream -->
+            <div class="card" data-category="Milk">
+                <span class="discount">20% OFF</span>
+                <img src="images/milk_prod.png" alt="Fresh Farm Milk">
+                <div class="card-info">
+                    <h3>Fresh Farm Milk</h3>
+                    <p class="product-desc">Pure, pasteurized full-cream milk sourced directly from local organic farms.</p>
+                    <p class="price">₹40</p>
+                    <p class="rating">★★★★☆ <span>(128)</span></p>
+                    <button class="add-btn" onclick="addToCart('Fresh Farm Milk', 40, 'images/milk_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Milk">
+                <span class="discount">10% OFF</span>
+                <img src="images/milk1.jpeg" alt="Fresh Dairy Cream">
+                <div class="card-info">
+                    <h3>Premium Dairy Cream</h3>
+                    <p class="product-desc">Thick, luscious cream, perfect for baking, cooking, or spreading.</p>
+                    <p class="price">₹120</p>
+                    <p class="rating">★★★★★ <span>(45)</span></p>
+                    <button class="add-btn" onclick="addToCart('Premium Dairy Cream', 120, 'images/milk1.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Milk">
+                <span class="discount">15% OFF</span>
+                <img src="images/milk_prod.png" alt="Skimmed Milk">
+                <div class="card-info">
+                    <h3>Low Fat Skimmed Milk</h3>
+                    <p class="product-desc">Lighter alternative with zero fat, maintaining all the essential nutrients.</p>
+                    <p class="price">₹35</p>
+                    <p class="rating">★★★★☆ <span>(64)</span></p>
+                    <button class="add-btn" onclick="addToCart('Low Fat Skimmed Milk', 35, 'images/milk_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Category: Cheese & Paneer -->
+            <div class="card" data-category="Paneer">
+                <span class="discount">15% OFF</span>
+                <img src="images/paneer_prod.png" alt="Quality Malai Paneer">
+                <div class="card-info">
+                    <h3>Quality Malai Paneer</h3>
+                    <p class="product-desc">Soft and fresh cottage cheese with a rich, creamy texture perfect for your curries.</p>
+                    <p class="price">₹100</p>
+                    <p class="rating">★★★★★ <span>(256)</span></p>
+                    <button class="add-btn" onclick="addToCart('Quality Malai Paneer', 100, 'images/paneer_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Paneer">
+                <span class="discount">15% OFF</span>
+                <img src="images/chese.jpg" alt="Deli Style Sliced Cheese">
+                <div class="card-info">
+                    <h3>Deli Sliced Cheese</h3>
+                    <p class="product-desc">Premium processed cheese slices, great for sandwiches and burgers.</p>
+                    <p class="price">₹150</p>
+                    <p class="rating">★★★★☆ <span>(89)</span></p>
+                    <button class="add-btn" onclick="addToCart('Deli Sliced Cheese', 150, 'images/chese.jpg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Paneer">
+                <span class="discount">20% OFF</span>
+                <img src="images/paneer3.jpeg" alt="Organic Tofu">
+                <div class="card-info">
+                    <h3>Fresh Organic Tofu</h3>
+                    <p class="product-desc">High-protein plant-based alternative with a firm, versatile texture.</p>
+                    <p class="price">₹80</p>
+                    <p class="rating">★★★★☆ <span>(42)</span></p>
+                    <button class="add-btn" onclick="addToCart('Fresh Organic Tofu', 80, 'images/paneer3.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Category: Frozen Desserts -->
+            <div class="card" data-category="Icecream">
+                <span class="discount">10% OFF</span>
+                <img src="images/icecream_prod.png" alt="Classic Icecream">
+                <div class="card-info">
+                    <h3>Classic Icecream</h3>
+                    <p class="product-desc">Velvety smooth vanilla ice cream made with real dairy and natural extracts.</p>
+                    <p class="price">₹50</p>
+                    <p class="rating">★★★★☆ <span>(98)</span></p>
+                    <button class="add-btn" onclick="addToCart('Classic Icecream', 50, 'images/icecream_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Icecream">
+                <span class="discount">20% OFF</span>
+                <img src="images/icecream1.jpeg" alt="Traditional Malai Kulfi">
+                <div class="card-info">
+                    <h3>Traditional Malai Kulfi</h3>
+                    <p class="product-desc">Frozen Indian dessert made with thickened milk and cardamom spikes.</p>
+                    <p class="price">₹35</p>
+                    <p class="rating">★★★★★ <span>(110)</span></p>
+                    <button class="add-btn" onclick="addToCart('Traditional Malai Kulfi', 35, 'images/icecream1.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Category: Dairy Beverages -->
+            <div class="card" data-category="Beverages">
+                <span class="discount">35% OFF</span>
+                <img src="images/lassi.jpeg" alt="Sweet Saffron Lassi">
+                <div class="card-info">
+                    <h3>Sweet Saffron Lassi</h3>
+                    <p class="product-desc">A refreshing blend of yogurt, sugar, and premium saffron strands.</p>
+                    <p class="price">₹40</p>
+                    <p class="rating">★★★★☆ <span>(84)</span></p>
+                    <button class="add-btn" onclick="addToCart('Sweet Saffron Lassi', 40, 'images/lassi.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Beverages">
+                <span class="discount">25% OFF</span>
+                <img src="images/butter milk.jpeg" alt="Spiced Butter Milk">
+                <div class="card-info">
+                    <h3>Spiced Butter Milk</h3>
+                    <p class="product-desc">Cool, light beverage flavored with roasted cumin and fresh coriander.</p>
+                    <p class="price">₹40</p>
+                    <p class="rating">★★★★☆ <span>(67)</span></p>
+                    <button class="add-btn" onclick="addToCart('Spiced Butter Milk', 40, 'images/butter milk.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Beverages">
+                <span class="discount">10% OFF</span>
+                <img src="images/lassi_prod.png" alt="Fresh Mango Lassi">
+                <div class="card-info">
+                    <h3>Fresh Mango Lassi</h3>
+                    <p class="product-desc">A delightful blend of fresh mangoes and creamy yogurt, served chilled.</p>
+                    <p class="price">₹55</p>
+                    <p class="rating">★★★★★ <span>(120)</span></p>
+                    <button class="add-btn" onclick="addToCart('Fresh Mango Lassi', 55, 'images/lassi_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Beverages">
+                <span class="discount">15% OFF</span>
+                <img src="images/buttermilk_prod.png" alt="Mint Masala Chaas">
+                <div class="card-info">
+                    <h3>Mint Masala Chaas</h3>
+                    <p class="product-desc">Refreshing traditional buttermilk with a hint of mint and roasted spices.</p>
+                    <p class="price">₹35</p>
+                    <p class="rating">★★★★☆ <span>(92)</span></p>
+                    <button class="add-btn" onclick="addToCart('Mint Masala Chaas', 35, 'images/buttermilk_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Category: Butter & Ghee -->
+            <div class="card" data-category="Bakery">
+                <span class="discount">25% OFF</span>
+                <img src="images/butter.jpeg" alt="Premium Yellow Butter">
+                <div class="card-info">
+                    <h3>Premium Yellow Butter</h3>
+                    <p class="product-desc">Pure cow butter churned to perfection for that golden texture and rich taste.</p>
+                    <p class="price">₹100</p>
+                    <p class="rating">★★★★☆ <span>(45)</span></p>
+                    <button class="add-btn" onclick="addToCart('Premium Yellow Butter', 100, 'images/butter.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Bakery">
+                <span class="discount">5% OFF</span>
+                <img src="images/butter_prod.png" alt="Artisanal Cow Ghee">
+                <div class="card-info">
+                    <h3>Artisanal Cow Ghee</h3>
+                    <p class="product-desc">Pure cow ghee clarified via traditional Bilona method for maximum nutrition.</p>
+                    <p class="price">₹650</p>
+                    <p class="rating">★★★★★ <span>(210)</span></p>
+                    <button class="add-btn" onclick="addToCart('Artisanal Cow Ghee', 650, 'images/butter_prod.png')">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Category: Yogurt & Probiotics -->
+            <div class="card" data-category="Healthy">
+                <span class="discount">20% OFF</span>
+                <img src="images/curd.jpeg" alt="Fresh Farm Curd">
+                <div class="card-info">
+                    <h3>Fresh Farm Curd</h3>
+                    <p class="product-desc">Thick, probiotic-rich curd with a traditional set-style consistency.</p>
+                    <p class="price">₹30</p>
+                    <p class="rating">★★★★☆ <span>(142)</span></p>
+                    <button class="add-btn" onclick="addToCart('Fresh Farm Curd', 30, 'images/curd.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Healthy">
+                <span class="discount">15% OFF</span>
+                <img src="images/yogurt.jpeg" alt="Greek Style Yogurt">
+                <div class="card-info">
+                    <h3>Greek Style Yogurt</h3>
+                    <p class="product-desc">Authentic strained yogurt that is high in protein and low in sugar.</p>
+                    <p class="price">₹20</p>
+                    <p class="rating">★★★★☆ <span>(112)</span></p>
+                    <button class="add-btn" onclick="addToCart('Greek Style Yogurt', 20, 'images/yogurt.jpeg')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="section-title-wrap">
+            <h2>Happy Customers</h2>
+            <div class="line"></div>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"The milk from Dairy Door is incredibly fresh. I can taste the difference from store-bought. My whole family loves it — we've been subscribers for 6 months!"</p>
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Priya+Sharma&background=random" alt="User">
+                    <div>
+                        <span class="user-name">Priya Sharma</span>
+                        <span class="user-city">Mumbai</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Best ghee I've ever tasted. The bilona process really makes a difference — such rich aroma and flavour. Never buying from a supermarket again!"</p>
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Rajesh+Patel&background=random" alt="User">
+                    <div>
+                        <span class="user-name">Rajesh Patel</span>
+                        <span class="user-city">Ahmedabad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="testimonial-text">"Their paneer is so soft and fresh — perfect for paneer tikka. Morning delivery by 7 AM is a total game-changer for meal prepping!"</p>
+                <div class="user-info">
+                    <img src="https://ui-avatars.com/api/?name=Ananya+Nair&background=random" alt="User">
+                    <div>
+                        <span class="user-name">Ananya Nair</span>
+                        <span class="user-city">Bangalore</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="logo">🥛 DairyDoor</div>
+                <p>Bringing the freshest dairy products from farm to your doorstep every morning. Pure, natural, and full of goodness since 2018.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Products</h3>
+                <ul>
+                    <li><a href="#products">Fresh Milk</a></li>
+                    <li><a href="#products">Desi Ghee</a></li>
+                    <li><a href="#products">Curd & Lassi</a></li>
+                    <li><a href="#products">Paneer</a></li>
+                    <li><a href="#products">Butter & Cream</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Our Farms</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Dairy Door. All rights reserved. Made with ❤️ for dairy lovers across India.</p>
+        </div>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>

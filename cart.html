@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Dairy Door</title>
+    <link rel="stylesheet" href="home.css">
+    <style>
+        /* Additional adjustment for readability on Cart page */
+        .qty-btn {
+            background: #eee;
+            border: 1px solid #ddd;
+            width: 28px;
+            height: 28px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .qty-btn:hover { background: #ddd; }
+        .cart-actions input {
+            text-align: center;
+            border: 1px solid #ddd;
+            margin: 0 4px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Dairy Door</div>
+
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="home.html#products">Browse Products</a>
+            <a href="cart.html" class="cart-btn active">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <main class="cart-container">
+        
+        <div class="cart-items" id="cart-items-list">
+            <!-- Dynamic items from JS -->
+        </div>
+
+        <div class="cart-summary">
+            <h3>Order Summary</h3>
+            <hr style="margin: 15px 0; border-color: #eee;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                <span>Subtotal:</span>
+                <span id="subtotal">₹0</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                <span>Delivery Charges:</span>
+                <span>₹40</span>
+            </div>
+            <hr style="margin: 15px 0; border-color: #eee;">
+            <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 1.2rem;">
+                <span>Total:</span>
+                <span id="total-price">₹0</span>
+            </div>
+
+            <button class="checkout-btn" onclick="alert('Order Successful! Thanks for choosing Dairy Door.')">Proceed to Checkout</button>
+            <a href="home.html" style="display: block; text-align: center; margin-top: 15px; text-decoration: none; color: #2874f0;">Continue Shopping</a>
+        </div>
+
+    </main>
+
+    <footer style="margin-top: 100px;">
+        <p>© 2026 Dairy Door. All rights reserved.</p>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Dairy Door</title>
+    <link rel="stylesheet" href="home.css">
+    <style>
+        .details-container { display: flex; padding: 60px 40px; gap: 60px; max-width: 1200px; margin: auto; }
+        .details-image { flex: 1; border-radius: 12px; overflow: hidden; background: #f9f9f9; }
+        .details-image img { width: 100%; height: auto; display: block; }
+        .details-info { flex: 1; }
+        .details-info h1 { font-size: 2.5rem; margin-bottom: 20px; color: #222; }
+        .details-info .detail-category { font-size: 0.9rem; color: #2874f0; background: #eef4ff; padding: 5px 12px; border-radius: 20px; display: inline-block; margin-bottom: 20px; }
+        .details-info .detail-price { font-size: 2rem; font-weight: 800; color: #fb641b; margin-bottom: 25px; }
+        .details-info .detail-desc { font-size: 1.1rem; line-height: 1.6; color: #555; margin-bottom: 35px; }
+        .details-actions { display: flex; gap: 20px; }
+        .details-actions button { flex: 1; padding: 18px; font-size: 1.1rem; font-weight: 700; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+        .add-to-cart-detail { background: #ff9f00; color: white; border: none; }
+        .buy-now-detail { background: #fb641b; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="home.html" style="text-decoration: none; color: inherit;">Dairy Door</a></div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="cart.html" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <main class="details-container" id="product-detail-view">
+        <div class="details-image">
+            <img id="detail-img" src="" alt="">
+        </div>
+        <div class="details-info">
+            <span class="detail-category" id="detail-category">Fresh Dairy</span>
+            <h1 id="detail-name">Product Name</h1>
+            <div class="detail-price" id="detail-price">₹0</div>
+            <p class="detail-desc" id="detail-desc">Loading details...</p>
+            
+            <div class="details-actions">
+                <button class="add-to-cart-detail" id="detail-add-btn">Add to Cart</button>
+                <button class="buy-now-detail" onclick="window.location.href='cart.html'">Go to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="home.js"></script>
+</body>
+</html>

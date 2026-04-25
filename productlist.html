@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products - Dairy Door</title>
+    <link rel="stylesheet" href="home.css">
+    <style>
+        .list-header { padding: 40px 5%; background: #fdfdfd; text-align: center; }
+        .list-header h1 { font-size: 2.5rem; margin-bottom: 30px; }
+        .list-container { padding: 0 5% 80px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Dairy Door</div>
+        <div class="search">
+            <input type="text" id="search-input" placeholder="Search products">
+        </div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <div class="dropdown">
+                Categories
+                <div class="dropdown-content">
+                    <p onclick="filterCategory('all')">All Products</p>
+                    <p onclick="filterCategory('Milk')">Milk & Cream</p>
+                    <p onclick="filterCategory('Paneer')">Cheese & Paneer</p>
+                    <p onclick="filterCategory('Icecream')">Frozen Desserts</p>
+                    <p onclick="filterCategory('Beverages')">Dairy Beverages</p>
+                    <p onclick="filterCategory('Bakery')">Butter & Ghee</p>
+                    <p onclick="filterCategory('Healthy')">Yogurt & Probitoics</p>
+                </div>
+            </div>
+            <a href="login.html">Login</a>
+            <a href="cart.html" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <div class="list-header">
+        <h1 id="list-title">All Products</h1>
+        <hr style="width: 100px; margin: auto; border: 2px solid #2874f0; background: #2874f0;">
+    </div>
+
+    <main class="list-container">
+        <div id="list-grid" class="product-grid">
+            <!-- For demonstration, product list page will redirect to home if data isn't hardcoded here. -->
+            <p style="text-align: center; font-style: italic; color: #777;">Loading products...</p>
+        </div>
+    </main>
+
+    <script src="home.js"></script>
+    <script>
+        // Temporary: redirecting the "Loading products..." message for the UX.
+        // In this implementation, since we have all products on home, 
+        // home page acts both as landing and product listing with filters.
+        setTimeout(() => {
+            window.location.href = 'home.html#products';
+        }, 800);
+    </script>
+</body>
+</html>

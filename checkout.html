@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Dairy Door</title>
+    <link rel="stylesheet" href="home.css">
+    <style>
+        .checkout-container { display: flex; padding: 40px; gap: 40px; max-width: 1200px; margin: auto; }
+        .checkout-form { flex: 2; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .order-summary-box { flex: 1; background: #f9f9f9; padding: 30px; border-radius: 12px; height: fit-content; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; }
+        .order-items-summary p { display: flex; justify-content: space-between; margin-bottom: 10px; color: #555; }
+        .order-items-summary span { font-weight: 600; color: #222; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Dairy Door</div>
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="cart.html">Back to Cart</a>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+        <div class="checkout-form">
+            <h2>Shipping Information</h2>
+            <form id="checkout-form-element" onsubmit="placeOrder(event)">
+                <div style="display: flex; gap: 20px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>First Name</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Last Name</label>
+                        <input type="text" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Address</label>
+                    <input type="text" placeholder="House No, Street, Area" required>
+                </div>
+                <div style="display: flex; gap: 20px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>City</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Pincode</label>
+                        <input type="text" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required>
+                </div>
+                
+                <h2 style="margin-top: 40px;">Payment Method</h2>
+                <div class="form-group">
+                    <label><input type="radio" name="pay" checked> Cash on Delivery</label>
+                </div>
+                
+                <button type="submit" class="checkout-btn" style="background: #2874f0; margin-top: 20px;">Place Order</button>
+            </form>
+        </div>
+
+        <div class="order-summary-box">
+            <h3>Your Order</h3>
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+            <div id="order-items-summary" class="order-items-summary">
+                <!-- Dynamic Items -->
+            </div>
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+            <p style="display: flex; justify-content: space-between; margin-bottom: 10px;">Subtotal: <span id="checkout-subtotal">₹0</span></p>
+            <p style="display: flex; justify-content: space-between; margin-bottom: 10px;">Delivery: <span>₹40</span></p>
+            <p style="display: flex; justify-content: space-between; margin-top: 20px; font-weight: 800; font-size: 1.2rem;">Total: <span id="checkout-total">₹0</span></p>
+        </div>
+    </main>
+
+    <script src="home.js"></script>
+</body>
+</html>
